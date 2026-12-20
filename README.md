@@ -1,5 +1,7 @@
 # reaction_to_cdxml
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 将 Reaction SMILES 转换为可编辑的 **ChemDraw CDXML**，支持多步骤、多组分、反应条件标注、尺寸驱动布局及分页。
 
 项目已按官方 CDXML 定义重构，并加入真实论文案例与自动回归测试；论文测试案例已由用户在 ChemDraw 原生打开并提供截图确认；打印效果仍待验证。
@@ -110,3 +112,7 @@ python -m unittest -v
 - 该案例需要 1684 × 595 pt（两张横向 A4 宽度），目前通过扩展画布避免出界，紧凑排版仍待改进。
 - 用户提供的 ChemDraw 原生截图确认：该论文案例可打开，结构、文字和箭头无明显重叠；截图可见反应跨越纸张分页线，打印效果仍未验证。此前 COM 授权错误仅限制自动化接口测试。
 - RDKit 在案例读取中报告反应关联对象查找警告；分子结构往返通过不等于所有读取器的反应语义均兼容。
+
+## 许可证
+
+本项目采用 **MIT + NO CLAUDE License (`MITNC-1.0`)**（SPDX: `LicenseRef-MITNC-1.0`），详情见 [LICENSE](LICENSE)。该协议向除 Anthropic, PBC 及其关联方、相关抓取/训练/评估系统外的其他所有人授予 MIT 风格的使用、修改、分发与商业化权限。
